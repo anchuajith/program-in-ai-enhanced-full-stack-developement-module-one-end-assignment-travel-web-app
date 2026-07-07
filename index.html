@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Home - Travel Web</title>
+    <link rel="stylesheet" href="./assets/css/style.css" />
+  </head>
+  <body>
+    <header>
+      <a href="index.html">
+        <img src="./assets/images/logo.png" alt="Travel Web Logo" />
+      </a>
+
+      <button class="hamburger" onClick="toggleNav()">☰</button>
+
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#destinations">Destinations</a></li>
+          <li><a href="#blog">Blog</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="auth-button">
+        <button>Login</button>
+        <button>Sign Up</button>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero Section -->
+      <section class="hero-section">
+        <div class="container">
+          <div class="hero-description">
+            <h1>Discover Your Next Adventure</h1>
+            <p>
+              Explore breathtaking destinations, unforgettable experiences, and
+              create memories that last a lifetime. Whether you're planning a
+              relaxing beach vacation or an exciting mountain adventure, we've
+              got you covered.
+            </p>
+
+            <button>Explore Tours</button>
+          </div>
+
+          <div class="hero-image">
+            <img src="./assets/images/hero.jpg" alt="Travel Destination" />
+          </div>
+
+          <div class="hero-search">
+            <h3>Find Your Perfect Trip</h3>
+
+            <form>
+              <input type="text" placeholder="Destination" />
+
+              <input type="date" />
+
+              <select>
+                <option>1 Traveler</option>
+                <option>2 Travelers</option>
+                <option>3 Travelers</option>
+                <option>4+ Travelers</option>
+              </select>
+
+              <button type="submit">Search</button>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Section -->
+      <section class="about-section" id="about">
+        <div class="container">
+          <h1>Why Travel With Us?</h1>
+
+          <p>
+            We believe every journey should be memorable. Our expert travel
+            planners help you discover unique destinations while ensuring
+            comfort, safety, and unforgettable experiences.
+          </p>
+
+          <div class="card">
+            <img src="./assets/images/about.jpg" alt="Happy Travelers" />
+
+            <h3>Trusted Travel Experts</h3>
+
+            <p>
+              Our experienced team carefully plans every itinerary to ensure
+              your vacation is smooth, enjoyable, and stress-free.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Destinations -->
+      <section class="destinations-section" id="destinations">
+        <div class="container">
+          <h1>Popular Destinations</h1>
+
+          <p>
+            Explore some of the world's most beautiful places chosen by
+            thousands of happy travelers.
+          </p>
+
+          <div class="card">
+            <div class="card-img">
+              <img src="./assets/images/bali.jpg" alt="Bali" />
+            </div>
+
+            <div class="card-title">
+              <h3>Bali, Indonesia</h3>
+            </div>
+
+            <div class="card-paragraph">
+              <p>
+                Relax on stunning beaches, visit ancient temples, and experience
+                Bali's vibrant culture.
+              </p>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-img">
+              <img src="./assets/images/paris.jpg" alt="Paris" />
+            </div>
+
+            <div class="card-title">
+              <h3>Paris, France</h3>
+            </div>
+
+            <div class="card-paragraph">
+              <p>
+                Discover iconic landmarks, world-class cuisine, and the romantic
+                charm of the City of Light.
+              </p>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-img">
+              <img src="./assets/images/swiss.jpg" alt="Switzerland" />
+            </div>
+
+            <div class="card-title">
+              <h3>Swiss Alps</h3>
+            </div>
+
+            <div class="card-paragraph">
+              <p>
+                Experience breathtaking mountain landscapes, scenic train rides,
+                and unforgettable outdoor adventures.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section class="contact-section" id="contact">
+        <div class="container">
+          <div class="contact-description">
+            <h2>Let's Plan Your Dream Vacation</h2>
+
+            <p>
+              Have questions or need help planning your next adventure? Our
+              travel experts are here to help you every step of the way.
+            </p>
+
+            <p><strong>Email:</strong> info@travelweb.com</p>
+            <p><strong>Phone:</strong> +91 98765 43210</p>
+            <p><strong>Working Hours:</strong> Mon - Sat | 9 AM - 6 PM</p>
+          </div>
+
+          <div class="contact-form">
+            <form>
+              <input type="text" placeholder="Your Name" />
+
+              <input type="email" placeholder="Email Address" />
+
+              <textarea
+                rows="5"
+                placeholder="Tell us about your dream trip..."
+              ></textarea>
+
+              <button type="submit">Send Message</button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 Travel Web. All Rights Reserved.</p>
+    </footer>
+
+    <script src="./assets/js/main.js"></script>
+  </body>
+</html>

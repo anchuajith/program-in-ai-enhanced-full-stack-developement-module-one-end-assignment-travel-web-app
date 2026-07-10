@@ -9,6 +9,11 @@ body{
     box-shadow: 0 1px 3px rgba(0,0,0,0.2);   
     padding: 20px;
     margin: 0;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: #fff;
 }
 .hamburger,
 .hamburger-close{
@@ -44,13 +49,46 @@ nav ul li a{
     border:none;
     background-color: rgb(216, 116, 3);
     color: #fff;
-
+   margin-right: 100px;
 }
 .nav-toggle{
     display: flex;
     justify-content: space-between;
     grid-column: span 2;
 }
+.hero-section .container button,
+.contact-section .container button{
+    padding: 15px;
+    font-size: 1rem;
+    color: #fff;
+    background-color: rgb(216, 116, 3);
+    border: none;
+  }
+
+  .contact-form .form-control,
+  .search-form .form-control{
+    margin-bottom: 20px;
+    padding-top:10px;
+    padding-bottom:10px;
+    font-size: 1rem;
+    border-radius: 5px;
+    text-align: center;
+    width:200px;    
+  }
+  .hero-search h3{
+    text-align: center;
+  }
+  footer{
+    display: flex;
+    justify-content: center;
+    background-color: black;
+    color: #fff;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+  }
+
+
 @media screen and (max-width: 768px) {
    .nav-toggle{
     display: none;
@@ -117,14 +155,145 @@ nav ul li a{
   }
   .hero-section .container{
     padding:20px;
-    font-size: 1.5rem;
+    font-size: 1.3rem;
   }
-  .hero-section .container button{
+  .hero-section .container button,
+  .contact-section .container button{
     width:100%;
-    padding: 10px;
-    font-size: 1.5rem;
-    color: #fff;
-    background-color: rgb(216, 116, 3);
-    border: none;
   }
+  .hero-section .container .hero-image img,
+  .destinations-section .container .card-img img{
+    width:100%;
+  }
+ .search-form .form-control{
+    display: block;
+    width: 100%;
+    margin-bottom: 20px;
+    padding-top:10px;
+    padding-bottom:10px;
+    font-size: 1.5rem;
+    border-radius: 5px;
+    text-align: center;
+    
+  }
+  .search-form .form-control.submit{
+    height: 50px;
+    
+  }
+  .about-section,
+  .destinations-section,
+  .contact-section{
+    padding:20px;
+    font-size: 1.5rem;
+
+  }
+ .about-section .container .card img{
+    width:100%;
+  }
+ .contact-form .form-control{
+    display: block;
+    width: 100%;    
+    font-size: 1.5rem;
+
+  }
+
 }
+@media screen and (min-width: 769px) {
+  .hero-section .container{
+    display: grid;
+    grid-template-columns: 4;
+  }
+
+.hero-image,
+.hero-description{
+    padding: 20px;
+    margin-top: 100px;
+  }
+  .hero-search{
+    grid-column: span 2;
+    justify-self: center;
+  }
+ .hero-image img{
+    width: 400px;
+  }
+  .hero-description{
+    margin:100px;
+    font-size: x-large;
+  }
+  .contact-form .form-control,
+  .search-form .form-control{   
+    display: inline-flex; 
+    
+  }
+ .search-form .form-control.submit{
+    width: fit-content;
+    
+  }
+  .about-section,
+  .destinations-section{
+    text-align: center;
+  }
+  .about-section .about-card{
+       display: flex;
+       justify-content: space-between;
+  }
+  .about-card .card{
+    height: 400px;
+  }
+  .about-section .about-card .card img{
+       width: 150px;
+       height: 150px;
+  }
+  .destinations-section .destination-card{
+    display: flex;
+    justify-content: space-between;
+  }
+   .destinations-section .destination-card .card{
+       border: 1px solid black;
+       margin: 30px;
+  }
+ .destinations-section .destination-card .card img{
+    width:100%;
+    height: 500px;
+  }
+.destinations-section .destination-card .card .card-title,
+.destinations-section .destination-card .card .card-paragraph{
+    padding:5px;
+    text-align: center;
+  }
+.destinations-section .destination-card .card .card-title {
+    font-size: 1.5rem;
+  }
+   h1{
+    font-size: 2rem;
+   }
+   .contact-section{
+    background-color: darkgray;
+    color: #fff;
+   }
+   .contact-section .container{
+    display: flex;
+    padding: 20px;
+    justify-content: space-around;
+   }
+   .contact-form{
+    margin-top:55px;
+    width: 50%;
+
+   }
+   .contact-form .form-control{
+    display: block;
+    align-self: center;
+   }
+
+   .contact-form .form-control{
+    margin-bottom: 20px;
+    padding-top:10px;
+    padding-bottom:10px;
+    font-size: 1rem;
+    border-radius: 5px;
+    text-align: center;
+    width:100%;    
+  }
+  
+} 

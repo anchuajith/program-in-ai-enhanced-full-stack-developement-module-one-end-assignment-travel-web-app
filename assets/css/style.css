@@ -1,0 +1,130 @@
+body{
+    margin:0;
+    padding:0;
+}
+.header{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    padding: 1rem;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.2);   
+    padding: 20px;
+    margin: 0;
+}
+.hamburger,
+.hamburger-close{
+    display: none;
+}
+.logo img{
+    width: 80px;
+    height: 80px;
+    grid-column: span 1;
+}
+nav ul{
+    display: inline-flex;
+    list-style: none;
+}
+nav ul li a{
+    text-decoration: none;
+    margin-left: 1.5rem;
+    font-size: 1.25rem;
+    color: rgb(216, 116, 3);
+
+}
+.auth-button button{
+    width: 6rem;
+    padding: 0.70rem;
+    font-size: 1rem;
+    border-radius: 5px;
+}
+.btn-login{
+    border:none;
+    background-color: #fff;
+}
+.btn-register{
+    border:none;
+    background-color: rgb(216, 116, 3);
+    color: #fff;
+
+}
+.nav-toggle{
+    display: flex;
+    justify-content: space-between;
+    grid-column: span 2;
+}
+@media screen and (max-width: 768px) {
+   .nav-toggle{
+    display: none;
+
+  }
+   .nav-toggle.active{
+    display:block;
+  }
+  
+  .hamburger{
+    display: block;
+    width: 80px;
+    height: 80px;
+    border: none;
+    font-size: 1.5rem;
+    background-color: #fff;
+    grid-column: span 1;
+    justify-self: end;
+  }
+  .hamburger-close{
+    display: none;
+    width: 80px;
+    height: 80px;
+    border: none;
+    font-size: 1.5rem;
+    background-color: #fff;
+    grid-column: span 1;
+    justify-self: end;
+}
+  .hamburger.active{
+    display: none;
+  }
+   .hamburger-close.active{
+    display: block;
+}
+  .header{
+    grid-template-columns: repeat(2,1fr);
+  }
+  nav.active ul{
+    display: block;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    border-bottom:0.5px solid #cfcaca;
+    padding-bottom: 10px;
+  }
+  nav.active ul li{
+    margin-left: 0;
+    padding-left: 0;
+    line-height: 2.5rem;
+
+  }
+  nav.active ul li a{
+    font-size: 1.5rem;
+  }
+  .auth-button{
+    text-align: center;
+    border-bottom:0.5px solid #cfcaca;
+    padding: 10px;
+  }
+  .auth-button button{
+    font-size: 1.2rem;
+  }
+  .hero-section .container{
+    padding:20px;
+    font-size: 1.5rem;
+  }
+  .hero-section .container button{
+    width:100%;
+    padding: 10px;
+    font-size: 1.5rem;
+    color: #fff;
+    background-color: rgb(216, 116, 3);
+    border: none;
+  }
+}

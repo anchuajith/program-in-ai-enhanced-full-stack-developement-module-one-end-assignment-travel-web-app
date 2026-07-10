@@ -25,10 +25,9 @@
       <div class="nav-toggle" id="nav-toggle">
         <nav class="nav" id="nav">
           <ul>
-            <li><a href="index.html">Home</a></li>
+            <li><a href="#hero-section">Home</a></li>
             <li><a href="#about">About</a></li>
             <li><a href="#destinations">Destinations</a></li>
-            <li><a href="#blog">Blog</a></li>
             <li><a href="#contact">Contact</a></li>
           </ul>
         </nav>
@@ -42,7 +41,7 @@
 
     <main>
       <!-- Hero Section -->
-      <section class="hero-section">
+      <section class="hero-section" id="hero-section">
         <div class="container">
           <div class="hero-description">
             <h1>Discover Your Next Adventure</h1>
@@ -50,32 +49,40 @@
               Explore breathtaking destinations, unforgettable experiences, and
               create memories that last a lifetime. Whether you're planning a
               relaxing beach vacation or an exciting mountain adventure, we've
-              got you covered.
+              got you covered. Let us help you discover the perfect journey
+              tailored to your travel dreams and budget
             </p>
 
             <button>Explore Tours</button>
           </div>
 
           <div class="hero-image">
-            <img src="./assets/images/hero.jpg" alt="Travel Destination" />
+            <img
+              src="./assets/images/hero-image.jpeg"
+              alt="Travel Destination"
+            />
           </div>
 
           <div class="hero-search">
             <h3>Find Your Perfect Trip</h3>
 
-            <form>
-              <input type="text" placeholder="Destination" />
+            <form class="search-form">
+              <input
+                class="form-control"
+                type="text"
+                placeholder="Destination"
+              />
 
-              <input type="date" />
+              <input class="form-control" type="date" />
 
-              <select>
+              <select class="form-control">
                 <option>1 Traveler</option>
                 <option>2 Travelers</option>
                 <option>3 Travelers</option>
                 <option>4+ Travelers</option>
               </select>
 
-              <button type="submit">Search</button>
+              <button type="submit" class="form-control submit">Search</button>
             </form>
           </div>
         </div>
@@ -92,15 +99,56 @@
             comfort, safety, and unforgettable experiences.
           </p>
 
-          <div class="card">
-            <img src="./assets/images/about.jpg" alt="Happy Travelers" />
+          <div class="about-card">
+            <div class="card">
+              <img src="./assets/images/trust.jpeg" alt="Happy Travelers" />
 
-            <h3>Trusted Travel Experts</h3>
+              <h3>Trusted Travel Experts</h3>
 
-            <p>
-              Our experienced team carefully plans every itinerary to ensure
-              your vacation is smooth, enjoyable, and stress-free.
-            </p>
+              <p>
+                Our experienced team carefully plans every itinerary to ensure
+                your vacation is smooth, enjoyable, and stress-free.
+              </p>
+            </div>
+
+            <div class="card">
+              <img
+                src="./assets/images/affordable.jpeg"
+                alt="Affordable Packages"
+              />
+
+              <h3>Affordable Travel Packages</h3>
+
+              <p>
+                We offer budget-friendly travel packages without compromising on
+                comfort, quality, or unforgettable experiences.
+              </p>
+            </div>
+
+            <div class="card">
+              <img
+                src="./assets/images/customer.jpeg"
+                alt="24/7 Customer Support"
+              />
+
+              <h3>24/7 Customer Support</h3>
+
+              <p>
+                Our dedicated support team is available around the clock to
+                assist you before, during, and after your trip.
+              </p>
+            </div>
+
+            <div class="card">
+              <img src="./assets/images/plan.jpeg" alt="Custom Travel Plans" />
+
+              <h3>Personalized Travel Plans</h3>
+
+              <p>
+                Every traveler is unique. We create customized itineraries
+                tailored to your interests, schedule, and budget.
+              </p>
+            </div>
           </div>
         </div>
       </section>
@@ -114,55 +162,56 @@
             Explore some of the world's most beautiful places chosen by
             thousands of happy travelers.
           </p>
+          <div class="destination-card">
+            <div class="card">
+              <div class="card-img">
+                <img src="./assets/images/bali.jpeg" alt="Bali" />
+              </div>
 
-          <div class="card">
-            <div class="card-img">
-              <img src="./assets/images/bali.jpg" alt="Bali" />
+              <div class="card-title">
+                <h3>Bali, Indonesia</h3>
+              </div>
+
+              <div class="card-paragraph">
+                <p>
+                  Relax on stunning beaches, visit ancient temples, and
+                  experience Bali's vibrant culture.
+                </p>
+              </div>
             </div>
 
-            <div class="card-title">
-              <h3>Bali, Indonesia</h3>
+            <div class="card">
+              <div class="card-img">
+                <img src="./assets/images/paris.jpeg" alt="Paris" />
+              </div>
+
+              <div class="card-title">
+                <h3>Paris, France</h3>
+              </div>
+
+              <div class="card-paragraph">
+                <p>
+                  Discover iconic landmarks, world-class cuisine, and the
+                  romantic charm of the City of Light.
+                </p>
+              </div>
             </div>
 
-            <div class="card-paragraph">
-              <p>
-                Relax on stunning beaches, visit ancient temples, and experience
-                Bali's vibrant culture.
-              </p>
-            </div>
-          </div>
+            <div class="card">
+              <div class="card-img">
+                <img src="./assets/images/switzerland.jpeg" alt="Switzerland" />
+              </div>
 
-          <div class="card">
-            <div class="card-img">
-              <img src="./assets/images/paris.jpg" alt="Paris" />
-            </div>
+              <div class="card-title">
+                <h3>Swiss Alps</h3>
+              </div>
 
-            <div class="card-title">
-              <h3>Paris, France</h3>
-            </div>
-
-            <div class="card-paragraph">
-              <p>
-                Discover iconic landmarks, world-class cuisine, and the romantic
-                charm of the City of Light.
-              </p>
-            </div>
-          </div>
-
-          <div class="card">
-            <div class="card-img">
-              <img src="./assets/images/swiss.jpg" alt="Switzerland" />
-            </div>
-
-            <div class="card-title">
-              <h3>Swiss Alps</h3>
-            </div>
-
-            <div class="card-paragraph">
-              <p>
-                Experience breathtaking mountain landscapes, scenic train rides,
-                and unforgettable outdoor adventures.
-              </p>
+              <div class="card-paragraph">
+                <p>
+                  Experience breathtaking mountain landscapes, scenic train
+                  rides, and unforgettable outdoor adventures.
+                </p>
+              </div>
             </div>
           </div>
         </div>
@@ -178,7 +227,12 @@
               Have questions or need help planning your next adventure? Our
               travel experts are here to help you every step of the way.
             </p>
-
+            <p>
+              Whether you're looking for the perfect destination, customized
+              travel packages, or expert travel advice, we're just a message
+              away. Contact us today, and let's turn your dream vacation into an
+              unforgettable experience.
+            </p>
             <p><strong>Email:</strong> info@travelweb.com</p>
             <p><strong>Phone:</strong> +91 98765 43210</p>
             <p><strong>Working Hours:</strong> Mon - Sat | 9 AM - 6 PM</p>
@@ -186,16 +240,23 @@
 
           <div class="contact-form">
             <form>
-              <input type="text" placeholder="Your Name" />
+              <input class="form-control" type="text" placeholder="Your Name" />
 
-              <input type="email" placeholder="Email Address" />
+              <input
+                class="form-control"
+                type="email"
+                placeholder="Email Address"
+              />
 
               <textarea
                 rows="5"
                 placeholder="Tell us about your dream trip..."
+                class="form-control"
               ></textarea>
 
-              <button type="submit">Send Message</button>
+              <button class="form-control submit" type="submit">
+                Send Message
+              </button>
             </form>
           </div>
         </div>
